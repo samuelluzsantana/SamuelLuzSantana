@@ -25,7 +25,7 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/ps2-memory-card.svg" width="100%" alt="Memory Card Browser — Tech Stack"/>
+  <img src="./assets/ps2-memory-card-v2.svg" width="100%" alt="Memory Card Browser — Tech Stack"/>
 </div>
 
 <br/>
