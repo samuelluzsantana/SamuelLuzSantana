@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="206" viewBox="0 0 840 206" role="img" aria-label="System Configuration — About Samuel Luz">
+  <defs>
+    <radialGradient id="nebulaBg" cx="25%" cy="35%" r="85%">
+      <stop offset="0%" stop-color="#5d4d8c"/>
+      <stop offset="52%" stop-color="#2c2448"/>
+      <stop offset="100%" stop-color="#1c1731"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .t { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .rod-spin { transform-origin: 112px 106px; animation: spin 22s linear infinite; }
+    @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { .rod-spin { animation: none !important; } }
+  </style>
+
+  <rect x="1" y="1" width="838" height="204" rx="14" fill="url(#nebulaBg)" stroke="#6c5aa3" stroke-width="1.4"/>
+
+  <!-- Rotating 12 Glass Rods (System Configuration wheel) -->
+  <g class="rod-spin" opacity="0.62" stroke="#9fc9ff" stroke-width="2" stroke-linecap="round">
+    <line x1="112" y1="54" x2="112" y2="74"/>
+    <line x1="138" y1="61" x2="128" y2="78"/>
+    <line x1="157" y1="80" x2="140" y2="90"/>
+    <line x1="164" y1="106" x2="144" y2="106"/>
+    <line x1="157" y1="132" x2="140" y2="122"/>
+    <line x1="138" y1="151" x2="128" y2="134"/>
+    <line x1="112" y1="158" x2="112" y2="138"/>
+    <line x1="86" y1="151" x2="96" y2="134"/>
+    <line x1="67" y1="132" x2="84" y2="122"/>
+    <line x1="60" y1="106" x2="80" y2="106"/>
+    <line x1="67" y1="80" x2="84" y2="90"/>
+    <line x1="86" y1="61" x2="96" y2="78"/>
+    <circle cx="112" cy="106" r="10" fill="none" stroke="#4fc3f0" stroke-width="1.6"/>
+  </g>
+
+  <text x="218" y="36" fill="#e0e84a" font-size="16" font-weight="600" class="t">System Configuration</text>
+  <line x1="218" y1="46" x2="808" y2="46" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1"/>
+
+  <g transform="translate(218, 72)" class="t" font-size="13.5">
+    <text x="0" y="0" fill="#a9a9b1">User</text>
+    <text x="155" y="0" fill="#4fc3f0" font-weight="600">Samuel Luz ("sam" · @sxwuell) · 22 y/o</text>
+
+    <text x="0" y="26" fill="#a9a9b1">Workplace</text>
+    <text x="155" y="26" fill="#ececf0">Itaú — Software Engineer / Front-end</text>
+
+    <text x="0" y="52" fill="#a9a9b1">Education</text>
+    <text x="155" y="52" fill="#ececf0">UFABC — Science &amp; Technology / Computer Science</text>
+
+    <text x="0" y="78" fill="#a9a9b1">Origin &amp; Path</text>
+    <text x="155" y="78" fill="#ececf0">Brazilian · Studying programming since 2018</text>
+
+    <text x="0" y="104" fill="#a9a9b1">Interests</text>
+    <text x="155" y="104" fill="#ececf0">Listening to music · Basketball (hooper) · Coding</text>
+  </g>
+</svg>

@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="320" viewBox="0 0 840 320" role="img" aria-label="Samuel Luz — PlayStation 2 System Menu">
+  <defs>
+    <linearGradient id="bootBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#010203"/>
+      <stop offset="55%" stop-color="#040d21"/>
+      <stop offset="100%" stop-color="#0d2b6b"/>
+    </linearGradient>
+    <radialGradient id="horizonGlow" cx="30%" cy="56%" r="54%">
+      <stop offset="0%" stop-color="#1e5ddb" stop-opacity="0.72"/>
+      <stop offset="48%" stop-color="#113278" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#010203" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="45%" stop-color="#7fd6ff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#1e5ddb" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="towerFace" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4fc3f0" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0b2254" stop-opacity="0.1"/>
+    </linearGradient>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <style>
+    .ps2-title { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 500; }
+    .ps2-caps { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 700; letter-spacing: 2.2px; }
+    .orb-ring { transform-origin: 248px 162px; animation: spinOrbs 14s linear infinite; }
+    .orb-ring-inner { transform-origin: 248px 162px; animation: spinOrbsRev 9s linear infinite; }
+    .cube-a { animation: floatA 6.5s ease-in-out infinite alternate; }
+    .cube-b { animation: floatB 8.2s ease-in-out -1.5s infinite alternate; }
+    .cube-c { animation: floatA 7.4s ease-in-out -3s infinite alternate; }
+    .cursor-pulse { animation: cursorGlow 2.4s ease-in-out infinite alternate; }
+    @keyframes spinOrbs { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes spinOrbsRev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @keyframes floatA { from { transform: translateY(0px); } to { transform: translateY(-9px); } }
+    @keyframes floatB { from { transform: translateY(0px); } to { transform: translateY(8px); } }
+    @keyframes cursorGlow { from { opacity: 0.72; } to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .orb-ring, .orb-ring-inner, .cube-a, .cube-b, .cube-c, .cursor-pulse { animation: none !important; }
+    }
+  </style>
+
+  <!-- Frame & Boot Void -->
+  <rect x="1" y="1" width="838" height="318" rx="14" fill="url(#bootBg)" stroke="#1e4fa8" stroke-width="1.5"/>
+  <rect x="1" y="1" width="838" height="318" rx="14" fill="url(#horizonGlow)"/>
+
+  <!-- Subtle PS2 Boot Towers / Data Cubes -->
+  <g opacity="0.55">
+    <g class="cube-a">
+      <polygon points="62,210 88,196 114,210 88,224" fill="#4fc3f0" fill-opacity="0.32" stroke="#78d5ff" stroke-width="0.9"/>
+      <polygon points="62,210 88,224 88,308 62,294" fill="url(#towerFace)" stroke="#2b6de0" stroke-width="0.7"/>
+      <polygon points="114,210 88,224 88,308 114,294" fill="#103072" fill-opacity="0.45" stroke="#2b6de0" stroke-width="0.7"/>
+    </g>
+    <g class="cube-b">
+      <polygon points="118,238 140,226 162,238 140,250" fill="#8197ec" fill-opacity="0.3" stroke="#9db2ff" stroke-width="0.8"/>
+      <polygon points="118,238 140,250 140,312 118,300" fill="url(#towerFace)" stroke="#2b6de0" stroke-width="0.6"/>
+      <polygon points="162,238 140,250 140,312 162,300" fill="#0d265c" fill-opacity="0.45" stroke="#2b6de0" stroke-width="0.6"/>
+    </g>
+    <g class="cube-c">
+      <polygon points="712,72 736,59 760,72 736,85" fill="#4fc3f0" fill-opacity="0.24" stroke="#4fc3f0" stroke-width="0.85"/>
+      <polygon points="712,72 736,85 736,118 712,105" fill="#1e5ddb" fill-opacity="0.22" stroke="#4fc3f0" stroke-width="0.7"/>
+      <polygon points="760,72 736,85 736,118 760,105" fill="#0d275c" fill-opacity="0.3" stroke="#4fc3f0" stroke-width="0.7"/>
+    </g>
+    <g class="cube-b">
+      <polygon points="756,120 774,110 792,120 774,130" fill="#8197ec" fill-opacity="0.2" stroke="#8197ec" stroke-width="0.75"/>
+      <polygon points="756,120 774,130 774,154 756,144" fill="#1e5ddb" fill-opacity="0.16" stroke="#8197ec" stroke-width="0.6"/>
+      <polygon points="792,120 774,130 774,154 792,144" fill="#0a1f4a" fill-opacity="0.25" stroke="#8197ec" stroke-width="0.6"/>
+    </g>
+  </g>
+
+  <!-- Iconic 7 Orbiting PS2 Light Orbs -->
+  <g filter="url(#softGlow)">
+    <circle cx="248" cy="162" r="56" fill="none" stroke="#4fc3f0" stroke-opacity="0.18" stroke-width="1"/>
+    <g class="orb-ring">
+      <circle cx="248" cy="106" r="10" fill="url(#orbCore)"/>
+      <circle cx="292" cy="127" r="8.5" fill="url(#orbCore)" opacity="0.92"/>
+      <circle cx="302" cy="175" r="7.5" fill="url(#orbCore)" opacity="0.82"/>
+      <circle cx="272" cy="213" r="6.5" fill="url(#orbCore)" opacity="0.72"/>
+      <circle cx="224" cy="213" r="7.5" fill="url(#orbCore)" opacity="0.8"/>
+      <circle cx="194" cy="175" r="8.5" fill="url(#orbCore)" opacity="0.88"/>
+      <circle cx="204" cy="127" r="9" fill="url(#orbCore)" opacity="0.95"/>
+    </g>
+    <g class="orb-ring-inner">
+      <circle cx="248" cy="134" r="4" fill="#ffffff" opacity="0.85"/>
+      <circle cx="272" cy="176" r="3.5" fill="#7fd6ff" opacity="0.75"/>
+      <circle cx="224" cy="176" r="3.5" fill="#8197ec" opacity="0.75"/>
+    </g>
+  </g>
+
+  <!-- Top Status Bar -->
+  <text x="32" y="34" fill="#a9a9b1" font-size="11" class="ps2-caps">SAMUEL LUZ  ·  OSDSYS 2.00</text>
+  <text x="808" y="34" text-anchor="end" fill="#e0e84a" font-size="11" class="ps2-caps">UFABC · ITAÚ · BR</text>
+  <line x1="32" y1="46" x2="808" y2="46" stroke="#4fc3f0" stroke-opacity="0.22" stroke-width="1"/>
+
+  <!-- Main Menu Typography (Right column, authentic OSDSYS Title Case) -->
+  <g transform="translate(390, 108)">
+    <text x="0" y="0" fill="#a9a9b1" font-size="13" class="ps2-title">Front-end Developer · Software Engineer</text>
+    <text x="0" y="38" fill="#4fc3f0" font-size="34" class="ps2-title cursor-pulse" style="text-shadow: 0 2px 6px #000;">Samuel Luz</text>
+    <text x="0" y="68" fill="#ececf0" font-size="17" class="ps2-title">Browser  —  Tech Stack &amp; Memory Card</text>
+    <text x="0" y="96" fill="#6d6d73" font-size="17" class="ps2-title">System Configuration  —  @sxwuell</text>
+    <text x="0" y="128" fill="#a9a9b1" font-size="12.5" class="ps2-title">Studying programming since 2018 · luz.is-a.dev</text>
+  </g>
+
+  <!-- Bottom Hint Bar with authentic outline PS2 glyphs -->
+  <line x1="32" y1="274" x2="808" y2="274" stroke="#4fc3f0" stroke-opacity="0.18" stroke-width="1"/>
+  <g transform="translate(32, 296)" class="ps2-title" font-size="12.5">
+    <!-- X -->
+    <g transform="translate(0, -10)" fill="none" stroke="#8197ec" stroke-width="1.6">
+      <path d="M0,0 L10,10 M10,0 L0,10"/>
+    </g>
+    <text x="18" y="0" fill="#ececf0">Enter Profile</text>
+
+    <!-- Circle -->
+    <circle cx="132" cy="-5" r="5.5" fill="none" stroke="#e8505e" stroke-width="1.6"/>
+    <text x="145" y="0" fill="#a9a9b1">Music Rotation</text>
+
+    <!-- Triangle -->
+    <polygon points="268,-10 274,0 262,0" fill="none" stroke="#3fc48e" stroke-width="1.6"/>
+    <text x="282" y="0" fill="#a9a9b1">Version Info</text>
+
+    <!-- Square -->
+    <rect x="386" y="-10" width="10" height="10" fill="none" stroke="#ef8ad9" stroke-width="1.6"/>
+    <text x="404" y="0" fill="#a9a9b1">luz.is-a.dev</text>
+
+    <text x="776" y="0" text-anchor="end" fill="#6d6d73" font-size="11" class="ps2-caps">MEMORY CARD SLOT 1</text>
+  </g>
+</svg>
