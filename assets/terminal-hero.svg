@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="292" viewBox="0 0 840 292" role="img" aria-label="sam@ufabc terminal profile">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .blink { animation: blink 1.1s steps(1, end) infinite; }
+    @keyframes blink { 0%, 50% { opacity: 1; } 50.01%, 100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .blink { animation: none !important; } }
+  </style>
+  <rect x="1" y="1" width="838" height="290" rx="12" fill="#0c0f14" stroke="#262c36" stroke-width="1.4"/>
+  <!-- Titlebar -->
+  <rect x="1" y="1" width="838" height="34" rx="12" fill="#151a22"/>
+  <rect x="1" y="22" width="838" height="13" fill="#151a22"/>
+  <line x1="1" y1="35" x2="839" y2="35" stroke="#262c36" stroke-width="1"/>
+  <circle cx="22" cy="18" r="5.5" fill="#ff5f56"/>
+  <circle cx="40" cy="18" r="5.5" fill="#ffbd2e"/>
+  <circle cx="58" cy="18" r="5.5" fill="#27c93f"/>
+  <text x="420" y="22" text-anchor="middle" fill="#8b949e" font-size="12" class="mono">sam@ufabc — zsh — 80×24</text>
+
+  <!-- Terminal Body -->
+  <g transform="translate(26, 62)" class="mono" font-size="13.5">
+    <text x="0" y="0"><tspan fill="#3fb950">sam@ufabc</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#f0f6fc">cat profile.json</tspan></text>
+    <text x="0" y="26" fill="#8b949e">{</text>
+    <text x="20" y="48"><tspan fill="#79c0ff">"name"</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#a5d6ff">"Samuel Luz"</tspan><tspan fill="#8b949e">, </tspan><tspan fill="#79c0ff">"aka"</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#a5d6ff">["sam", "@sxwuell"]</tspan><tspan fill="#8b949e">,</tspan></text>
+    <text x="20" y="70"><tspan fill="#79c0ff">"role"</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#a5d6ff">"Software Engineer / Front-end Developer @ Itaú"</tspan><tspan fill="#8b949e">,</tspan></text>
+    <text x="20" y="92"><tspan fill="#79c0ff">"education"</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#a5d6ff">"UFABC — Science &amp; Technology / Computer Science"</tspan><tspan fill="#8b949e">,</tspan></text>
+    <text x="20" y="114"><tspan fill="#79c0ff">"studying_since"</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#d2a8ff">2018</tspan><tspan fill="#8b949e">, </tspan><tspan fill="#79c0ff">"age"</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#d2a8ff">22</tspan><tspan fill="#8b949e">, </tspan><tspan fill="#79c0ff">"country"</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#a5d6ff">"Brazil"</tspan><tspan fill="#8b949e">,</tspan></text>
+    <text x="20" y="136"><tspan fill="#79c0ff">"stack"</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#a5d6ff">["TypeScript", "JavaScript", "React", "Angular", "C#", "Python", "Java", "AWS"]</tspan><tspan fill="#8b949e">,</tspan></text>
+    <text x="20" y="158"><tspan fill="#79c0ff">"interests"</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#a5d6ff">["music", "basketball (hooper)", "coding"]</tspan><tspan fill="#8b949e">,</tspan></text>
+    <text x="20" y="180"><tspan fill="#79c0ff">"website"</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#a5d6ff">"https://luz.is-a.dev/"</tspan></text>
+    <text x="0" y="202" fill="#8b949e">}</text>
+    <text x="0" y="220"><tspan fill="#3fb950">sam@ufabc</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#f0f6fc">echo "it's nice to meet you!"</tspan></text>
+    <rect x="345" y="207" width="8.5" height="16" fill="#3fb950" class="blink"/>
+  </g>
+</svg>
