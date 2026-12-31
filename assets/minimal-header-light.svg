@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="176" viewBox="0 0 840 176" role="img" aria-label="Samuel Luz — Minimal Header">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .line-grow { transform-origin: 36px 118px; animation: grow 1.8s ease-out forwards; }
+    @keyframes grow { from { transform: scaleX(0.2); opacity: 0.4; } to { transform: scaleX(1); opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .line-grow { animation: none !important; } }
+  </style>
+  <rect x="1" y="1" width="838" height="174" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="36" y="42" fill="#475569" font-size="12" class="mono">SAMUEL LUZ · @SXWUELL · BRAZIL</text>
+  <text x="36" y="84" fill="#0f172a" font-size="34" font-weight="700" class="sans">Hi, I'm Samuel Luz.</text>
+  <text x="36" y="108" fill="#475569" font-size="15" class="sans">Front-end Developer · Software Engineer at Itaú · Computer Science / S&amp;T at UFABC</text>
+  <rect x="36" y="122" width="96" height="3" rx="1.5" fill="#0f172a" class="line-grow"/>
+  <g transform="translate(36, 138)" class="mono" font-size="11">
+    <rect x="0" y="0" width="118" height="22" rx="11" fill="#f1f5f9" stroke="#e2e8f0"/>
+    <text x="59" y="14.5" text-anchor="middle" fill="#334155">Coding since 2018</text>
+    <rect x="128" y="0" width="96" height="22" rx="11" fill="#f1f5f9" stroke="#e2e8f0"/>
+    <text x="176" y="14.5" text-anchor="middle" fill="#334155">luz.is-a.dev</text>
+    <rect x="234" y="0" width="166" height="22" rx="11" fill="#f1f5f9" stroke="#e2e8f0"/>
+    <text x="317" y="14.5" text-anchor="middle" fill="#334155">Music · Hooper · Code</text>
+  </g>
+</svg>
